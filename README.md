@@ -90,3 +90,6 @@ The program performs:
 6. Result verification
 
 All operations are timed using CUDA events for accurate GPU-time measurement.
+
+## License
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
