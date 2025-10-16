@@ -1,0 +1,18 @@
+# Compiled executables
+cuda_test
+cuda_test_static
+cuda_test_fullstatic
+
+# Object files
+*.o
+*.obj
+
+# Core dumps
+core
+core.*
+
+# Editor files
+*~
+.*.swp
+.vscode/
+.idea/
